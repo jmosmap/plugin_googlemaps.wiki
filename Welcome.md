@@ -1,19 +1,19 @@
 # Plugin Googlemap - A Joomla plugin
 
-This is the Joomla plugin Google maps by Reumer based on Google Maps API version 3 ([Google Terms](http://code.google.com/intl/nl/apis/maps/terms.html)).
+This is the Joomla plugin Google maps by Reumer based on Google Maps API version 3 ([Google Terms](https://developers.google.com/maps/terms)).
 
 ## Install
 Just go to Joomla menu Extensions submenu extension manager tab install in your administration console. Upload and install the plugin with zip-file, for Joomla 1.5 use file with J15 in the name and for Joomla 2.5/3.x use file with J25_J3x in the name.
 Then go to Joomla menu Extensions submenu Plugin Manager and publish the Plugin Google Maps.
 
-After publishing the plugin go to the parameters of the plugin by clicking on the name of the plugin. Here you can set the defaults of the parameters and if you want to use Google Maps api version 3 the Google API key ([Google APIs Console](http://code.google.com/apis/console)</a>) because of the [usage limits and billing](http://code.google.com/intl/nl/apis/maps/documentation/javascript/usage.html).
+After publishing the plugin go to the parameters of the plugin by clicking on the name of the plugin. Here you can set the defaults of the parameters and if you want to use Google Maps api version 3 the Google API key ([Google APIs Console](https://console.developers.google.com)</a>) because of the [usage limits and billing](https://developers.google.com/maps/licensing).
 
 Always enable the plugin, because with the extra plugin parameter Published you can set if the mostag must be removed or that the mostag is replace with a Google map.
 
 ## How to use the plugin in content
 You can put the {mosmap} with parameters anywhere in content in  Joomla: intro text or main text of an article, components and modules. You can see examples and documentation on my demo site: [tech.reumer.net](http://tech.reumer.net).
 
-**Check the html of the content item so there are no html like <br />, <span> or &nbsp; between { } or in the html a return.**
+**Check the html of the content item so there are no html like &lt;br /&gt;, &lt;span&gt; or &nbsp; between { } or in the html a return.**
 **If you work with pure html code, be sure that there isn't any "\\r\\n" tags  in the mosmap string between { } in your database code.**
 **The plugin works for one line!**
 
@@ -39,4 +39,4 @@ You can change any of the parameters:
 
 For all parameters see [here](http://tech.reumer.net/Google-Maps/Documentation-of-plugin-Googlemap/parameters-of-plugin-google-maps.html)
 
-You can set the single Google key or Multiple urls and Google keys at the parameters by the plugin in the administrator of Joomla. You can register for a Google API Key [Google API Console](http://code.google.com/apis/console)
+You can set the single Google key or Multiple urls and Google keys at the parameters by the plugin in the administrator of Joomla. You can register for a Google API Key [Google API Console](https://console.developers.google.com)
