@@ -30,7 +30,7 @@ You can change any of the parameters:
 * lon and lat for the coordinates
 * zoom can be between 0 (world) and 19 (detailed)
 * mapType can be Normal (default), Satellite, Hybrid or Terrain
-* text is for the marker, that will show on the map with a balloon. If  you don't want to see the text, just set text=" and it will not  display, the text is the data displayed above the location pin. Usually  it would be used to display an address or hyperlink. A hyperlink is possible use the format: <a href=linkAddress target=linkTarget title=linkTitle>linkName</a>. Don't use (double) quotes!
+* text is for the marker, that will show on the map with a balloon. If  you don't want to see the text, just set text=" and it will not  display, the text is the data displayed above the location pin. Usually  it would be used to display an address or hyperlink. A hyperlink is possible use the format: &lt;a href=linkAddress target=linkTarget title=linkTitle>linkName&lt;/a&gt;. Don't use (double) quotes!
 * marker is for opening the infowindow (1 default) or close the infowindow (0) initially.
 * dir for adding get directions form for a route at maps.google.com to the coordinates.
 * tooltip is for the marker to have a tooltip when the mouse is on the marker (don't use HTML)
